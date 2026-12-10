@@ -1,0 +1,19 @@
+# Dependabot: security updates only (normal version updates are off: open-pull-requests-limit 0).
+# Minor and patch security fixes come grouped in one PR per ecosystem ("security-fixes").
+# .github/workflows/dependabot-auto-merge.yml merges them after the build passes.
+version: 2
+updates:
+  - package-ecosystem: npm
+    directories:
+      - "/"
+      - "/demos/GTA_VI_Landing"
+      - "/demos/League_of_Legends_Hero"
+      - "/demos/Valorant_Gaming_Landing"
+      - "/demos/Zentry_Premium"
+    schedule:
+      interval: daily
+    open-pull-requests-limit: 0
+    groups:
+      security-fixes:
+        applies-to: security-updates
+        update-types: [minor, patch]
